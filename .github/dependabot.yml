@@ -5,6 +5,8 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 3
+    assignees:
+      - Monolithoid
     groups:
       all:
         patterns: ["*"]
